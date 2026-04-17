@@ -1,0 +1,219 @@
+[
+     {
+          "id": "martini_01",
+          "nameCN": "經典馬丁尼",
+          "nameEN": "Dry Martini",
+          "image": "Martini.webp",
+          "price": 350,
+          "base": "Gin",
+          "abv": 38,
+          "recipe": [
+               {
+                    "name": "琴酒 Gin",
+                    "amount": "60 ml"
+               },
+               {
+                    "name": "乾苦艾酒 Dry Vermouth",
+                    "amount": "10 ml"
+               },
+               {
+                    "name": "橄欖 Olive",
+                    "amount": "1 顆"
+               }
+          ],
+          "method": "將材料倒入攪拌杯中，加入冰塊 Stir 至冷卻，濾入預冷的馬丁尼杯。"
+     },
+     {
+          "id": "mojito_01",
+          "nameCN": "莫希托",
+          "nameEN": "Mojito",
+          "image": "Mojito.jpg",
+          "price": 300,
+          "base": "Rum",
+          "abv": 12,
+          "recipe": [
+               {
+                    "name": "白蘭姆酒 White Rum",
+                    "amount": "45 ml"
+               },
+               {
+                    "name": "新鮮薄荷葉 Mint Leaves",
+                    "amount": "8-10 片"
+               },
+               {
+                    "name": "新鮮檸檬汁 Lime Juice",
+                    "amount": "20 ml"
+               },
+               {
+                    "name": "糖漿 Simple Syrup",
+                    "amount": "15 ml"
+               },
+               {
+                    "name": "蘇打水 Soda Water",
+                    "amount": "適量"
+               }
+          ],
+          "method": "在杯中輕壓薄荷與糖漿，加入碎冰與剩餘材料，攪拌均勻。"
+     },
+     {
+          "id": "old_fashioned_01",
+          "nameCN": "古典酒",
+          "nameEN": "Old Fashioned",
+          "image": "OldFashioned.jpg",
+          "price": 320,
+          "base": "Whisky",
+          "abv": 32,
+          "recipe": [
+               {
+                    "name": "波本威士忌 Bourbon",
+                    "amount": "60 ml"
+               },
+               {
+                    "name": "方糖 Sugar Cube",
+                    "amount": "1 顆"
+               },
+               {
+                    "name": "苦精 Angostura Bitters",
+                    "amount": "2 點"
+               },
+               {
+                    "name": "橙皮 Orange Peel",
+                    "amount": "1 片"
+               }
+          ],
+          "method": "在杯中將方糖與苦精壓碎混合，加入大冰塊與威士忌攪拌至融合。"
+     },
+     {
+          "id": "margarita_01",
+          "nameCN": "瑪格麗特",
+          "nameEN": "Margarita",
+          "image": "Margarita.jpg",
+          "price": 280,
+          "base": "Tequila",
+          "abv": 25,
+          "recipe": [
+               {
+                    "name": "龍舌蘭 Tequila",
+                    "amount": "45 ml"
+               },
+               {
+                    "name": "君度橙酒 Cointreau",
+                    "amount": "15 ml"
+               },
+               {
+                    "name": "新鮮檸檬汁 Lime Juice",
+                    "amount": "20 ml"
+               }
+          ],
+          "method": "將所有材料與冰塊放入雪克杯 Shake，濾入帶有鹽口圈的杯中。"
+     },
+     {
+          "id": "negroni_01",
+          "nameCN": "尼格羅尼",
+          "nameEN": "Negroni",
+          "image": "Negroni.jpg",
+          "price": 350,
+          "base": "Gin",
+          "abv": 30,
+          "recipe": [
+               {
+                    "name": "琴酒 Gin",
+                    "amount": "30 ml"
+               },
+               {
+                    "name": "金巴利 Campari",
+                    "amount": "30 ml"
+               },
+               {
+                    "name": "紅苦艾酒 Sweet Vermouth",
+                    "amount": "30 ml"
+               }
+          ],
+          "method": "經典 1:1:1 配方，加冰塊攪拌 Stir 後放入大冰塊與橙皮裝飾。"
+     },
+     {
+          "id": "espresso_martini_01",
+          "nameCN": "濃縮咖啡馬丁尼",
+          "nameEN": "Espresso Martini",
+          "image": "EspressoMartini.jpg",
+          "price": 380,
+          "base": "Vodka",
+          "abv": 18,
+          "recipe": [
+               {
+                    "name": "伏特加 Vodka",
+                    "amount": "50 ml"
+               },
+               {
+                    "name": "濃縮咖啡 Espresso",
+                    "amount": "30 ml"
+               },
+               {
+                    "name": "咖啡利口酒 Kahlua",
+                    "amount": "15 ml"
+               },
+               {
+                    "name": "糖漿 Simple Syrup",
+                    "amount": "10 ml"
+               }
+          ],
+          "method": "大力 Shake 以產生綿密泡沫，濾入馬丁尼杯並放上三顆咖啡豆裝飾。"
+     },
+     {
+          "id": "fries_01",
+          "nameCN": "黃金炸薯條",
+          "nameEN": "French Fries",
+          "image": "Fries.jpg",
+          "price": 150,
+          "base": "food",
+          "recipe": [
+               {
+                    "name": "進口馬鈴薯",
+                    "amount": "200g"
+               },
+               {
+                    "name": "特製調味鹽",
+                    "amount": "適量"
+               }
+          ],
+          "method": "高溫油炸至金黃酥脆，撒上調味鹽後熱騰騰上桌。"
+     },
+     {
+          "id": "nuggets_01",
+          "nameCN": "酥炸雞塊",
+          "nameEN": "Chicken Nuggets",
+          "image": "Nuggets.jpg",
+          "price": 180,
+          "base": "food",
+          "recipe": [
+               {
+                    "name": "優質雞塊",
+                    "amount": "8 塊"
+               },
+               {
+                    "name": "蜂蜜芥末醬/番茄醬",
+                    "amount": "1 份"
+               }
+          ],
+          "method": "現炸至外皮金黃酥脆，鎖住鮮美肉汁。"
+     },
+     {
+          "id": "braised_food_01",
+          "nameCN": "私房滷味拼盤",
+          "nameEN": "Braised Platter",
+          "image": "BraisedFood.jpeg",
+          "price": 220,
+          "base": "food",
+          "recipe": [
+               {
+                    "name": "特選牛腱/豆干/滷蛋/海帶",
+                    "amount": "1 份"
+               },
+               {
+                    "name": "獨門滷汁",
+                    "amount": "適量"
+               }
+          ],
+          "method": "使用多種中藥材細火慢燉，切片後淋上少量香油與蔥花。"
+     }
+]
